@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start face search web server (8511)",
+			"type": "shell",
+			"command": "C:\\Users\\shubh\\OneDrive\\Desktop\\Projects\\ceremony\\.venv\\Scripts\\python.exe",
+			"args": [
+				"-m",
+				"face_search.web",
+				"--port",
+				"8511"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
